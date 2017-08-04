@@ -14,3 +14,5 @@ Basically, the product is not added to the cart because the UcCartItem class (in
 Thanks for your help.
 
 UPDATE: cart is (sort of) working now with latest commit to 73/still-entity-related-bugs, but still doesn't show, although it's being registered to database.
+
+Follow this issue (https://github.com/robertgarrigos/ubercart/issues/73) if your are helping on this. Thanks!

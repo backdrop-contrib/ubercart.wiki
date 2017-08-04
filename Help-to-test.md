@@ -12,3 +12,5 @@ To test it:
 Basically, the product is not added to the cart because the UcCartItem class (in uc_cart.controller.inc file) is not well enough. Also other order classes in uc_order.controller.inc file need to be checked out.
 
 Thanks for your help.
+
+Update: cart is (sort of) working now with latest commit to 73/still-entity-related-bugs, but still doesn't show, although it's being registered to database.

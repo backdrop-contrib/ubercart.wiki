@@ -16,3 +16,5 @@ Thanks for your help.
 UPDATE: cart is (sort of) working now with latest commit to 73/still-entity-related-bugs, but still doesn't show, although it's being registered to database.
 
 Follow this issue (https://github.com/robertgarrigos/ubercart/issues/73) if your are helping on this. Thanks!
+
+__UPDATE__: it looks like we have this fixed now, thanks to @docwilmot. Big thanks!!

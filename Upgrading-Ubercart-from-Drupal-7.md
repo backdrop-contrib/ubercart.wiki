@@ -2,7 +2,7 @@ If you are upgrading an existing Ubercart installation from Drupal 7, there are 
 
 ## Stub Modules
 
-The issue to deal with is that Backdrop Ubercart relies on three modules that don't exist in Drupal:
+The [issue to deal with](https://github.com/backdrop-contrib/ubercart/issues/235) is that Backdrop Ubercart relies on three modules that don't exist in Drupal:
 
 * Ubercart (`ubercart`), a wrapper module for the core Ubercart modules;
 * Entity UI (`entity_ui`), needed for the Backdrop version of Rules;

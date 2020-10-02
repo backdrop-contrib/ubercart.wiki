@@ -21,14 +21,15 @@ Assuming you are following [the official upgrade instructions](https://backdropc
   * [entity_ui.zip](https://github.com/backdrop-contrib/ubercart/files/5318869/entity_ui.zip)
   * [ubercart.zip](https://github.com/backdrop-contrib/ubercart/files/5318870/ubercart.zip)
 
-2. In Step 2, "Prepare your Drupal site for upgrade", prior to substep 9 ("Make a second backup...calling it backdrop-ready.sql"), install those three modules into `sites/all/modules` of your Drupal installation;
+2. In Step 2, "Prepare your Drupal site for upgrade", prior to substep 9 ("Make a second backup...calling it backdrop-ready.sql"), 
+  
+    1. Install those three modules into `sites/all/modules` of your Drupal installation;
+    2. Enable those three modules. (They don't do anything. This just makes your database know that they exist, or rather, that they will be forthcoming.)
 
-3. Enable those three modules. (They don't do anything. This just makes your database know that they exist, or rather, that they will be forthcoming.)
+3. Continue with substep 9: make your second backup of the database to be used for Backdrop, e.g., backdrop-ready.sql.
 
-4. Continue with substep 9: make your second backup of the database to be used for Backdrop, e.g., backdrop-ready.sql.
+4. Once you have made that second backup, you can uninstall and remove the three stub modules from your Drupal installation.
 
-5. Once you have made that second backup, you can uninstall and remove the three stub modules from your Drupal installation.
-
-6. Continue with the rest of the migration/upgrade process.
+5. Continue with the rest of the migration/upgrade process.
 
 Of course, make sure that you've already installed the Backdrop versions of Rules, Entity Plus, and Entity UI in your Backdrop contrib folder prior to running update.php, or all of the above will be for naught.

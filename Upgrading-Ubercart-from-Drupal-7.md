@@ -17,7 +17,7 @@ So the solution is to install "stub" modules in the Drupal installation prior to
 Assuming you are following [the official upgrade instructions](https://backdropcms.org/upgrade-from-drupal) or something similar [like this](https://packweb.eu/blog/migrating-drupal-7-backdrop-cms), do the following: 
 
 1. Download and unzip these three modules, which are Drupal "stub" modules:
-    * [entity_plus.zip](https://github.com/backdrop-contrib/ubercart/files/5318868/entity_plus.zip)
+    * [entity_plus.zip](files/entity_plus.zip)
     * [entity_ui.zip](https://github.com/backdrop-contrib/ubercart/files/5318869/entity_ui.zip)
     * [ubercart.zip](https://github.com/backdrop-contrib/ubercart/files/5318870/ubercart.zip)
 

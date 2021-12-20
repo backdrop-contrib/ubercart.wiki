@@ -18,8 +18,8 @@ Assuming you are following [the official upgrade instructions](https://backdropc
 
 1. Download and unzip these three modules, which are Drupal "stub" modules:
     * [entity_plus.zip](files/entity_plus.zip)
-    * [entity_ui.zip](https://github.com/backdrop-contrib/ubercart/files/5318869/entity_ui.zip)
-    * [ubercart.zip](https://github.com/backdrop-contrib/ubercart/files/5318870/ubercart.zip)
+    * [entity_ui.zip](files/entity_ui.zip)
+    * [ubercart.zip](files/ubercart.zip)
 
 2. In Step 2, "Prepare your Drupal site for upgrade", prior to substep 9 ("Make a second backup...calling it backdrop-ready.sql"), 
   

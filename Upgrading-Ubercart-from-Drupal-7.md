@@ -1,3 +1,9 @@
+## UPDATE: Backdrop Core (as of version 1.22) now automatically enables required modules during upgrade.
+
+Just make sure that you have Entity UI and Entity Plus modules in your codebase before starting the upgrade.
+
+## Upgrade Instructions
+
 If you are upgrading an existing Ubercart installation from Drupal 7, there are some steps you can (should) take to ensure that your upgraded installation is fully enabled at the end of the process.
 
 ## Stub Modules
